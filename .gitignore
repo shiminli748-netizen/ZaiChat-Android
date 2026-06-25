@@ -1,0 +1,41 @@
+# ---- Sensitive: NEVER commit ----
+# Signing keystore (would let anyone forge app upgrades)
+*.keystore
+*.jks
+*.p12
+*.pem
+*.idsig
+
+# ---- Build outputs ----
+android-app/build/
+android-app/.gradle/
+android-app/local.properties
+*.apk
+*.aab
+*.dex
+*.class
+
+# ---- Local SDK / JDK (huge, system-specific) ----
+android-sdk/
+jdk-21/
+jdk*.tar.gz
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- Misc ----
+*.log
+.env
+
+# ---- Sandbox-only dirs that don't belong to this project ----
+skills/
+upload/
+node_modules/
+pyproject.toml
+uv.lock
+worklog.md
+
